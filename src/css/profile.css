@@ -1,0 +1,161 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.main-container {
+    display: flex;
+}
+
+nav {
+    width: 250px;
+    background-color: #181818;
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.top-content {
+    padding: 20px;
+}
+
+.nav-title h1 {
+    margin: 0;
+    font-size: 24px;
+    text-align: center;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.search i {
+    margin-right: 10px;
+}
+
+.search input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #282828;
+    color: #ffffff;
+}
+
+.border-bottom-nav {
+    margin-top: 20px;
+    border-bottom: 1px solid #282828;
+}
+
+.navigation-menu {
+    padding: 20px;
+}
+
+.navigation-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.navigation-menu ul li {
+    margin: 20px 0;
+}
+
+.navigation-menu ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+
+.navigation-menu ul li a i {
+    margin-right: 10px;
+}
+
+.navigation-menu ul li a h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #1f1f1f;
+}
+
+.header-main-content {
+    display: flex;
+    justify-content: flex-end;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #282828;
+}
+
+.header-main-icons i {
+    margin-left: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.profile-container {
+    background: #282828;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #383838;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.profile-pic img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.profile-info h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.profile-info p {
+    margin: 5px 0;
+    color: #b0b0b0;
+}
+
+.profile-details h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.profile-details p {
+    color: #b0b0b0;
+    line-height: 1.6;
+}
+
+.profile-details ul {
+    list-style: none;
+    padding: 0;
+}
+
+.profile-details ul li {
+    background: #383838;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}

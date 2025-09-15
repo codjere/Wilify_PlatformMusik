@@ -1,0 +1,184 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.kontainer-utama {
+    display: flex;
+}
+
+nav {
+    width: 250px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.konten-atas {
+    display: flex;
+    flex-direction: column;
+}
+
+.judul-nav h1 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.pencarian {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.pencarian i {
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+#input-pencarian {
+    width: 100%;
+    padding: 10px;
+    background-color: #333333;
+    border: none;
+    color: #ffffff;
+}
+
+.garis-bawah-nav {
+    border-bottom: 1px solid #444444;
+    margin-bottom: 20px;
+}
+
+.menu-navigasi ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-navigasi ul li {
+    margin-bottom: 10px;
+}
+
+.menu-navigasi ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+
+.menu-navigasi ul li a i {
+    margin-right: 10px;
+}
+
+.konten-utama {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.header-konten-utama {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.ikon-header-utama i {
+    color: #ffffff;
+    margin-left: 20px;
+}
+
+.kontainer-pengaturan {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.kontainer-pengaturan h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.bagian-pengaturan {
+    margin-bottom: 20px;
+}
+
+.bagian-pengaturan h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.bagian-pengaturan label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.bagian-pengaturan input {
+    width: 100%;
+    padding: 10px;
+    background-color: #333333;
+    border: none;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.tombol-simpan, .tombol-deaktivasi {
+    padding: 10px 20px;
+    background-color: #444444;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tombol-simpan:hover, .tombol-deaktivasi:hover {
+    background-color: #555555;
+}
+
+/* Gaya Responsif */
+@media (max-width: 768px) {
+    .kontainer-utama {
+        flex-direction: column;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    .konten-utama {
+        padding: 10px;
+    }
+
+    .kontainer-pengaturan {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .judul-nav h1 {
+        font-size: 20px;
+    }
+
+    .ikon-header-utama i {
+        margin-left: 10px;
+    }
+
+    .kontainer-pengaturan h2 {
+        font-size: 20px;
+    }
+
+    .bagian-pengaturan h3 {
+        font-size: 18px;
+    }
+
+    .bagian-pengaturan input {
+        padding: 8px;
+    }
+
+    .tombol-simpan, .tombol-deaktivasi {
+        padding: 8px 16px;
+    }
+}

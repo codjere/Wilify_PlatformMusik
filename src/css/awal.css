@@ -1,0 +1,215 @@
+@import url("https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&family=Average+Sans&family=Francois+One&family=IM+Fell+English:ital@0;1&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Italianno&family=Lusitana:wght@400;700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+}
+
+body {
+  background: linear-gradient(to bottom, #150301, #0b1827);
+  color: #fff;
+  font-family: "Inria Serif", sans-serif;
+}
+
+.popup {
+  position: absolute;
+  top: 17%;
+  right: 10%;
+  background-color: rgb(50, 50, 50);
+  padding: 1.6rem;
+  border-radius: 10px;
+  display: none;
+}
+
+.popup.clicked {
+  display: block;
+}
+
+.popup h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-family: "Francois One", sans-serif;
+  font-weight: 500;
+}
+
+.popup-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.popup-menu li {
+  list-style: none;
+  border: 1px solid #fff;
+  padding: 0.8rem;
+  font-size: 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.popup-menu li:hover {
+  background-color: rgb(65, 65, 65);
+}
+
+nav {
+  text-align: right;
+  padding: 2rem 1rem;
+  font-size: 3rem;
+}
+
+nav a {
+  color: #fff;
+  padding: 0 4rem;
+  font-size: 2.3rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav i:hover {
+  cursor: pointer;
+}
+
+.hero {
+  height: 100vh;
+  padding: 0 3rem;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 6rem;
+  font-family: "Aleo", sans-serif;
+}
+
+.title h1 {
+  font-size: 20rem;
+}
+
+.small-title {
+  display: grid;
+  align-items: end;
+  font-size: 1rem;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  padding: 0 2rem;
+  margin: auto;
+  text-align: center;
+  font-weight: 300;
+}
+
+.welcome {
+  display: flex;
+  align-items: center;
+  padding: 8rem 0;
+}
+
+.welcome-img img {
+  opacity: 0.7;
+}
+
+.welcome-content {
+  padding: 0 4rem;
+}
+
+.welcome-content h1 {
+  font-size: 5.4rem;
+  font-family: "Italianno", sans-serif;
+  letter-spacing: 3px;
+}
+
+.welcome-content p {
+  font-size: 1.7rem;
+  text-align: justify;
+  line-height: 38px;
+}
+
+.about {
+  padding: 7rem;
+  position: relative;
+}
+
+.about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: url(img/about-img.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.3;
+}
+
+.about-content {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8rem;
+}
+
+.grid-about-content h2 {
+  font-family: "Italianno", sans-serif;
+  font-size: 5rem;
+  letter-spacing: 2px;
+}
+
+.grid-about-content p {
+  font-size: 1.7rem;
+  text-align: justify;
+  line-height: 3rem;
+}
+
+.grid-about-content p .special-form {
+  color: rgb(205, 205, 205);
+  font-style: italic;
+}
+
+.closing {
+  text-align: center;
+  padding: 7rem 0;
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+
+.closing h1 {
+  font-family: "Italianno", sans-serif;
+}
+
+.closing p {
+  font-size: 1.4rem;
+  padding: 1.6rem 5rem;
+}
+
+footer {
+  background-color: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.foreword-footer {
+  margin: auto;
+  width: 500px;
+  font-size: 17px;
+}
+
+.contact {
+  margin-top: 1.7rem;
+  font-size: 1.4rem;
+}
+
+.contact a {
+  color: #fff;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
